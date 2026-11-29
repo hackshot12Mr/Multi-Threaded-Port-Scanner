@@ -18,5 +18,6 @@ A fast, lightweight, and multi-threaded TCP Port Scanner built with Python. It s
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/python-port-scanner.git
-   cd python-port-scanner
+   git clone https://github.com/hackshot12Mr/Multi-Threaded-Port-Scanner.git
+   cd Multi-Threaded-Port-Scanner
+   python port_scanner.py
